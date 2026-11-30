@@ -21,14 +21,8 @@ plugins {
     id("dev.sigstore.sign").version("2.4.0").apply(false)
 }
 
-// Sigstore signing is keyless: it needs an OIDC identity, which means GitHub
-// Actions in CI and an interactive browser flow anywhere else. Applying it
-// unconditionally would therefore hang local builds and the pull request
-// verification job, so it is opt-in via `-Psigstore` and the release workflow
-// is the only thing that passes it.
-//
-// This supplements PGP signing rather than replacing it; Maven Central still
-// requires the .asc files.
+// Only sign with sigstore when the property is present (e.g. in the publish workflow)
+// to prevent local builds that don't have access to an OIDC identity from hanging. 
 if (providers.gradleProperty("sigstore").isPresent) {
     apply(plugin = "dev.sigstore.sign")
 }

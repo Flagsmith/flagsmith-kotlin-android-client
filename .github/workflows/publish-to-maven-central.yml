@@ -15,9 +15,6 @@ jobs:
 
     environment: maven-central
 
-    # id-token is what Sigstore keyless signing binds the artifact to: it proves
-    # the release came from this repo and this workflow, which is the closest
-    # thing available to trusted publishing on Maven Central.
     permissions:
       contents: read
       id-token: write
