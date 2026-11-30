@@ -13,9 +13,6 @@ jobs:
     name: Publish
     runs-on: ubuntu-latest
 
-    # Gates the only job that can read the release signing key and the Sonatype
-    # token. Protection rules (required reviewers, `v*` tag restriction) are
-    # configured on the environment itself, not here.
     environment: maven-central
 
     steps:
