@@ -30,9 +30,6 @@ jobs:
       - name: Preconfigure gradle
         uses: ./.github/actions/prepare-gradle
 
-      # The release signing key is deliberately not available here. This job only
-      # needs to prove the publication assembles and signs, so it generates a
-      # throwaway key for the run rather than decrypting the real one into CI.
       - name: Test Build Process
         run: |
           export GNUPGHOME="$(mktemp -d)"
