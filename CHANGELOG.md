@@ -1,5 +1,24 @@
 # Changelog
 
+## [1.12.1](https://github.com/Flagsmith/flagsmith-kotlin-android-client/compare/v1.12.0...v1.12.1) (2026-12-05)
+
+
+### CI
+
+* Update sdk-spec to v0.10.1 ([#118](https://github.com/Flagsmith/flagsmith-kotlin-android-client/issues/118)) ([e40fd2f](https://github.com/Flagsmith/flagsmith-kotlin-android-client/commit/e40fd2f4d72202ec9368e5f1d6fdef3a7f11e2e3))
+
+
+### Dependency Updates
+
+* Pin Flagsmith/sdk-spec action to 942568f ([#117](https://github.com/Flagsmith/flagsmith-kotlin-android-client/issues/117)) ([dbae628](https://github.com/Flagsmith/flagsmith-kotlin-android-client/commit/dbae628c8a0e03bfcc88c3ab20411e589c8e2d0f))
+
+
+### Other
+
+* harden release and CI workflows ([#108](https://github.com/Flagsmith/flagsmith-kotlin-android-client/issues/108)) ([ec7f143](https://github.com/Flagsmith/flagsmith-kotlin-android-client/commit/ec7f1430be9111d1c8d5ad296d6a4f7997d93527))
+* remove release-please workflow ([#109](https://github.com/Flagsmith/flagsmith-kotlin-android-client/issues/109)) ([51b62df](https://github.com/Flagsmith/flagsmith-kotlin-android-client/commit/51b62df6fafa573e5b24edd567e340accc9b08b1))
+* Use the shared Renovate preset ([#116](https://github.com/Flagsmith/flagsmith-kotlin-android-client/issues/116)) ([e9a6b23](https://github.com/Flagsmith/flagsmith-kotlin-android-client/commit/e9a6b239415a0c0b75532303983361b8025030bc))
+
 ## [1.12.0](https://github.com/Flagsmith/flagsmith-kotlin-android-client/compare/v1.11.0...v1.12.0) (2026-11-23)
 
 
