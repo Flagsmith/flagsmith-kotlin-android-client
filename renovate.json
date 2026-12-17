@@ -10,11 +10,9 @@
             "addLabels": ["github-actions"]
         },
         {
-            "description": "Keep pinned Docker digests current. Version upgrades stay security-only.",
-            "matchManagers": ["dockerfile"],
+            "matchDatasources": ["docker"],
             "matchUpdateTypes": ["pinDigest", "digest"],
             "enabled": true,
-            "pinDigests": true,
             "groupName": "Docker images",
             "addLabels": ["docker"]
         }
