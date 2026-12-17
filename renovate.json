@@ -8,6 +8,15 @@
             "enabled": true,
             "groupName": "GitHub Actions",
             "addLabels": ["github-actions"]
+        },
+        {
+            "description": "Keep pinned Docker digests current. Version upgrades stay security-only.",
+            "matchManagers": ["dockerfile"],
+            "matchUpdateTypes": ["pin", "digest"],
+            "enabled": true,
+            "pinDigests": true,
+            "groupName": "Docker images",
+            "addLabels": ["docker"]
         }
     ]
 }
