@@ -16,6 +16,15 @@ plugins {
     id("maven-publish")
 
     id("com.vanniktech.maven.publish").version("0.29.0")
+
+    // Applied conditionally below, not here. See the `sigstore` property.
+    id("dev.sigstore.sign").version("2.4.0").apply(false)
+}
+
+// Only sign with sigstore when the property is present (e.g. in the publish workflow)
+// to prevent local builds that don't have access to an OIDC identity from hanging. 
+if (providers.gradleProperty("sigstore").isPresent) {
+    apply(plugin = "dev.sigstore.sign")
 }
 
 val versionNumber: String by lazy {
