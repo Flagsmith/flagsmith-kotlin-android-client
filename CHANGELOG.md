@@ -1,5 +1,32 @@
 # Changelog
 
+## [1.13.0](https://github.com/Flagsmith/flagsmith-kotlin-android-client/compare/v1.12.0...v1.13.0) (2026-12-17)
+
+
+### Features
+
+* sign releases with Sigstore alongside PGP ([#115](https://github.com/Flagsmith/flagsmith-kotlin-android-client/issues/115)) ([182aba5](https://github.com/Flagsmith/flagsmith-kotlin-android-client/commit/182aba57d6f1b9914361faa303a62a97a44e4a6b))
+
+
+### CI
+
+* Update sdk-spec to v0.10.1 ([#118](https://github.com/Flagsmith/flagsmith-kotlin-android-client/issues/118)) ([e40fd2f](https://github.com/Flagsmith/flagsmith-kotlin-android-client/commit/e40fd2f4d72202ec9368e5f1d6fdef3a7f11e2e3))
+
+
+### Dependency Updates
+
+* Pin Flagsmith/sdk-spec action to 942568f ([#117](https://github.com/Flagsmith/flagsmith-kotlin-android-client/issues/117)) ([dbae628](https://github.com/Flagsmith/flagsmith-kotlin-android-client/commit/dbae628c8a0e03bfcc88c3ab20411e589c8e2d0f))
+* Update GitHub Actions (major) ([#114](https://github.com/Flagsmith/flagsmith-kotlin-android-client/issues/114)) ([b5bea42](https://github.com/Flagsmith/flagsmith-kotlin-android-client/commit/b5bea42ae3a2bd43dd41ffa2bcce5f037eea467b))
+* Update Gradle to v8.14.9 [SECURITY] ([#120](https://github.com/Flagsmith/flagsmith-kotlin-android-client/issues/120)) ([29105e9](https://github.com/Flagsmith/flagsmith-kotlin-android-client/commit/29105e9364d201df0846a4c639613d36e7e681be))
+
+
+### Other
+
+* harden release and CI workflows ([#108](https://github.com/Flagsmith/flagsmith-kotlin-android-client/issues/108)) ([ec7f143](https://github.com/Flagsmith/flagsmith-kotlin-android-client/commit/ec7f1430be9111d1c8d5ad296d6a4f7997d93527))
+* remove release-please workflow ([#109](https://github.com/Flagsmith/flagsmith-kotlin-android-client/issues/109)) ([51b62df](https://github.com/Flagsmith/flagsmith-kotlin-android-client/commit/51b62df6fafa573e5b24edd567e340accc9b08b1))
+* Use the shared Renovate preset ([#116](https://github.com/Flagsmith/flagsmith-kotlin-android-client/issues/116)) ([e9a6b23](https://github.com/Flagsmith/flagsmith-kotlin-android-client/commit/e9a6b239415a0c0b75532303983361b8025030bc))
+* Verify build toolchain downloads against pinned checksums ([#121](https://github.com/Flagsmith/flagsmith-kotlin-android-client/issues/121)) ([0d99479](https://github.com/Flagsmith/flagsmith-kotlin-android-client/commit/0d994792895601402038ca7ccce6253131f7688f))
+
 ## [1.12.0](https://github.com/Flagsmith/flagsmith-kotlin-android-client/compare/v1.11.0...v1.12.0) (2026-11-23)
 
 
