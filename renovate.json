@@ -8,13 +8,6 @@
             "enabled": true,
             "groupName": "GitHub Actions",
             "addLabels": ["github-actions"]
-        },
-        {
-            "matchDatasources": ["docker"],
-            "matchUpdateTypes": ["pinDigest", "digest"],
-            "enabled": true,
-            "groupName": "Docker images",
-            "addLabels": ["docker"]
         }
     ]
 }
