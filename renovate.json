@@ -12,7 +12,7 @@
         {
             "description": "Keep pinned Docker digests current. Version upgrades stay security-only.",
             "matchManagers": ["dockerfile"],
-            "matchUpdateTypes": ["pin", "digest"],
+            "matchUpdateTypes": ["pinDigest", "digest"],
             "enabled": true,
             "pinDigests": true,
             "groupName": "Docker images",
